@@ -57,3 +57,10 @@ Clip compares images with texts description.
 If we change the text from spectacles to glaesses score is getting changed. .
 - **What surprised me:** That with this small number of lines we can create a similarity matrix, we can get the probability scores and logits.
 - **What's next:** Day 003 — Python Funtions, clasess, __init__ methods etc.
+
+
+### Day 003 · 2026-11-29 · Zero-shot CLIP on your own photographs
+- **What I did:** I learned about Functions, closures, decorators, classes, __init__ functions, methods etc.
+- **What surprised me:** nonlocal keyword purpose, python is not allowing local vars to change by nested function, **kwargs, *args
+- **What's next:** Day 004 — Dunder methods & operator overloading, Comprehensions, generators, iterators
+
