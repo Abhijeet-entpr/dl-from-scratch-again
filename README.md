@@ -59,8 +59,17 @@ If we change the text from spectacles to glaesses score is getting changed. .
 - **What's next:** Day 003 — Python Funtions, clasess, __init__ methods etc.
 
 
-### Day 003 · 2026-11-29 · Zero-shot CLIP on your own photographs
+### Day 003 · 2026-11-29 · Functions, classes etc.
 - **What I did:** I learned about Functions, closures, decorators, classes, __init__ functions, methods etc.
 - **What surprised me:** nonlocal keyword purpose, python is not allowing local vars to change by nested function, **kwargs, *args
 - **What's next:** Day 004 — Dunder methods & operator overloading, Comprehensions, generators, iterators
 
+### Day 004 · 2026-12-02 · Idiomatic Python
+- **What I did:** I learned about Dunder methods & operator overloading, generators & comprehensions (list, dict) etc..
+- **What surprised me:** I am surprised how generators are more memory efficient ( it pauses the execution and save the state the in the memory using yield keyword. Created 2d vector class and operations like add, sub mul etc. )
+- **What's next:** Day 005 — Dunder methods & operator overloading, Comprehensions, generators, iterators
+
+### Day 005 · 2026-12-03 · Ship Milestone M0
+- **What I did:** I learned about Modules, packages, imports, pytest: first real test suite
+- **What surprised me:** About the issue related the base path/root path from where the imports are taken
+- **What's next:** Day 006 — Readable, typed code
